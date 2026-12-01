@@ -1,6 +1,7 @@
 import base64
 import datetime
 from django.conf import settings
+from django.core.exceptions import ObjectDoesNotExist
 import jwt
 import logging
 import re
